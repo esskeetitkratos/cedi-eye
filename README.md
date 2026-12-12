@@ -6,12 +6,45 @@ Cedi Eye shows crypto prices in Ghana cedis (GHS), explains each coin in plain w
 
 **Live app:** https://cedi-eye.netlify.app
 
-## Screenshots and demo
+## Screenshots
 
-<!-- TODO: add your screenshots and demo video link below. -->
+**Demo video:** _add link here_
 
-- Demo video: _add link here_
-- Screenshots: _add images here_
+### Market
+
+![The Market page, listing top coins with prices in cedis, 24-hour change and 7-day charts](docs/screenshots/market.png)
+
+The Market page lists the top coins with prices in cedis, 24-hour change and a 7-day chart.
+
+### Coin page
+
+![Bitcoin's coin page with a gold 30-day price chart and a plain-words summary](docs/screenshots/bitcoin.png)
+
+Bitcoin's coin page shows a 30-day price chart in cedis and a summary in plain words.
+
+### Safety Check on USDC
+
+![The Safety Check for USDC showing a Danger signs verdict](docs/screenshots/usdc-safety-check.png)
+
+The Safety Check flags USDC with "Danger signs" and shows the holder check as "Could not check on this endpoint".
+
+### Portfolio
+
+![The Portfolio page with the My Holdings tab and an Add a coin form](docs/screenshots/portfolio.png)
+
+The Portfolio page, where you add the coins you hold and see what they are worth in cedis.
+
+### Wallet
+
+![The My Wallet tab showing a connected Phantom wallet's balance in cedis](docs/screenshots/wallet.png)
+
+The My Wallet tab reads a connected Phantom wallet and shows its value in cedis.
+
+### Check a Token
+
+![The Check a Token box showing a Few danger signs verdict for a new token](docs/screenshots/check-a-token.png)
+
+The Check a Token box runs the three safety checks on any Solana token address and gives a verdict.
 
 ## Features
 
