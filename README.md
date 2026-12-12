@@ -12,9 +12,9 @@ Cedi Eye shows crypto prices in Ghana cedis (GHS), explains each coin in plain w
 
 ### Market
 
-![The Market page, listing top coins with prices in cedis, 24-hour change and 7-day charts](docs/screenshots/market.png)
+![The Market page with the title "The whole crypto market at a glance", three large cedi stats, a market mood banner, the Check a Token box and the start of the Top 50 table](docs/screenshots/market.png)
 
-The Market page lists the top coins with prices in cedis, 24-hour change and a 7-day chart.
+The Market page opens with three large numbers in cedis: total market cap (GHC 21.35T, down 0.70%), 24-hour trading volume (GHC 558.37B) and Bitcoin dominance (54.5%). Below them are a plain-words market mood ("A little nervous"), the Check a Token box, and the Top 50 coins table.
 
 ### Coin page
 
@@ -30,9 +30,9 @@ The Safety Check gives USDC "Danger signs": its creator can print more coins and
 
 ### Portfolio
 
-![The My Holdings tab with a total value in cedis, a gold donut chart, and a list of Bitcoin, Solana, USDC and Jupiter holdings](docs/screenshots/portfolio.png)
+![The My Holdings tab with a total of GHC 593,179.77, a gold donut chart, and Bitcoin, Solana, USDC and Jupiter rows](docs/screenshots/portfolio.png)
 
-The My Holdings tab shows the total value of your coins in cedis, a donut chart of how it is split, and each coin with its value, 24-hour change and share of the total.
+The My Holdings tab shows the total value of your coins in cedis (GHC 593,179.77 here) and a gold donut chart of how it is split. Each row shows the amount you hold and the price of one coin, such as "10 SOL at GHC 697.36 each". The bold figure on the right is the value of the whole holding, with its 24-hour change and share of the total.
 
 ### Wallet
 
