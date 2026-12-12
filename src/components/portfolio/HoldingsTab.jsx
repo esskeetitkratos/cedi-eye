@@ -117,7 +117,7 @@ export function HoldingsTab() {
                       <span className="min-w-0">
                         <span className="block truncate font-semibold group-hover:text-gold">{r.name}</span>
                         <span className="block text-xs text-muted-foreground">
-                          {formatAmount(r.amount)} {r.symbol} · {formatGHS(r.price)}
+                          {formatAmount(r.amount)} {r.symbol} at {formatGHS(r.price)} each
                         </span>
                       </span>
                     </Link>
