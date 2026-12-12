@@ -18,33 +18,33 @@ The Market page lists the top coins with prices in cedis, 24-hour change and a 7
 
 ### Coin page
 
-![Bitcoin's coin page with a gold 30-day price chart and a plain-words summary](docs/screenshots/bitcoin.png)
+![Bitcoin's coin page with price, 24-hour stats, a gold 30-day chart with a price tooltip, and an In plain words summary](docs/screenshots/bitcoin.png)
 
-Bitcoin's coin page shows a 30-day price chart in cedis and a summary in plain words.
+Bitcoin's coin page shows the price in cedis, 24-hour high, low, volume and market cap, a 30-day chart you can hover for exact prices, and an "In plain words" summary.
 
 ### Safety Check on USDC
 
 ![The Safety Check for USDC showing a Danger signs verdict](docs/screenshots/usdc-safety-check.png)
 
-The Safety Check flags USDC with "Danger signs" and shows the holder check as "Could not check on this endpoint".
+The Safety Check gives USDC "Danger signs": its creator can print more coins and freeze them. The holder check shows "Could not check on this endpoint" because USDC has too many holder accounts.
 
 ### Portfolio
 
-![The Portfolio page with the My Holdings tab and an Add a coin form](docs/screenshots/portfolio.png)
+![The My Holdings tab with a total value in cedis, a gold donut chart, and a list of Bitcoin, Solana, USDC and Jupiter holdings](docs/screenshots/portfolio.png)
 
-The Portfolio page, where you add the coins you hold and see what they are worth in cedis.
+The My Holdings tab shows the total value of your coins in cedis, a donut chart of how it is split, and each coin with its value, 24-hour change and share of the total.
 
 ### Wallet
 
-![The My Wallet tab showing a connected Phantom wallet's balance in cedis](docs/screenshots/wallet.png)
+![The My Wallet tab for a connected Phantom wallet with 0 SOL and a whole-wallet value of GHC 0.00](docs/screenshots/wallet.png)
 
-The My Wallet tab reads a connected Phantom wallet and shows its value in cedis.
+The My Wallet tab reads a connected Phantom wallet and shows its total value in cedis. This wallet holds 0 SOL and no other tokens.
 
 ### Check a Token
 
-![The Check a Token box showing a Few danger signs verdict for a new token](docs/screenshots/check-a-token.png)
+![The Check a Token box showing a Be careful verdict for a token CoinGecko does not track](docs/screenshots/check-a-token.png)
 
-The Check a Token box runs the three safety checks on any Solana token address and gives a verdict.
+The Check a Token box runs the three checks on any Solana token address. This token gets "Be careful": nobody can print more coins or freeze them, but the 10 biggest accounts hold 71.9% of all coins.
 
 ## Features
 
