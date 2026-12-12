@@ -1,13 +1,14 @@
-// All CoinGecko calls live here. Free public API, no key.
-// The public tier is rate limited (roughly 5-30 calls a minute), so responses are cached
-// in memory and sessionStorage, and identical in-flight requests are shared.
+// All CoinGecko calls live here.
+// Production builds go through the Netlify function (netlify/functions/coingecko.js), which
+// adds the API key server-side. Local development calls the public API directly, no key.
+// Responses are cached in memory and sessionStorage, and identical in-flight requests are shared.
 //
 // CoinGecko has no GHS quote currency, so every call asks for USD and the money fields
 // are converted to cedis here. Callers always receive `.ghs` values; percentages are
 // left untouched because they are the same in any currency.
 import { getUsdToGhs } from './fx';
+import { buildCoinGeckoUrl } from './coingeckoRoute';
 
-const BASE = 'https://api.coingecko.com/api/v3';
 const STORAGE_PREFIX = 'cedi-eye:cg:';
 
 const memory = new Map(); // url -> { t, data }
@@ -49,8 +50,7 @@ function writeCache(url, data) {
 }
 
 async function get(path, params = {}, ttl = 60_000) {
-  const qs = new URLSearchParams(params).toString();
-  const url = `${BASE}${path}${qs ? `?${qs}` : ''}`;
+  const url = buildCoinGeckoUrl(path, params, { production: import.meta.env.PROD });
 
   const cached = readCache(url);
   if (cached && Date.now() - cached.t < ttl) return cached.data;
@@ -61,7 +61,7 @@ async function get(path, params = {}, ttl = 60_000) {
     try {
       res = await fetch(url, { headers: { accept: 'application/json' } });
     } catch {
-      // CoinGecko's 429 responses carry no CORS headers, so rate limits also land here.
+      // Direct (dev) calls: CoinGecko's 429 responses carry no CORS headers, so rate limits also land here.
       if (cached) return cached.data;
       throw new CoinGeckoError(
         'Could not reach CoinGecko. You may be offline, or the free API is busy. Wait a moment and try again.',
