@@ -64,7 +64,7 @@ export function MarketTable({ state, coins, tab, query, onClearQuery }) {
       ) : coins.length === 0 ? (
         <EmptyState
           icon={SearchX}
-          title={query ? `No coins match â€œ${query}â€` : tab === 'gainers' ? 'No gainers right now' : tab === 'losers' ? 'No losers right now' : 'No coins to show'}
+          title={query ? `No coins match “${query}”` : tab === 'gainers' ? 'No gainers right now' : tab === 'losers' ? 'No losers right now' : 'No coins to show'}
           message={query ? 'Try another name or symbol, or clear the search.' : 'Check back in a few minutes.'}
           action={
             query ? (
@@ -100,7 +100,7 @@ const Row = memo(function Row({ coin, index, wide }) {
         'group border-b border-white/[0.04] py-3 transition-colors last:border-b-0 hover:bg-white/[0.03] focus-visible:bg-white/[0.04] focus-visible:outline-none',
       )}
     >
-      <span className="hidden text-sm text-muted-foreground md:block">{coin.market_cap_rank ?? 'â€”'}</span>
+      <span className="hidden text-sm text-muted-foreground md:block">{coin.market_cap_rank ?? '—'}</span>
 
       <span className="flex min-w-0 items-center gap-3">
         <CoinIcon src={coin.image} symbol={coin.symbol} />
