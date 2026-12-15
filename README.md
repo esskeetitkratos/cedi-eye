@@ -6,9 +6,11 @@ Cedi Eye shows crypto prices in Ghana cedis (GHS), explains each coin in plain w
 
 **Live app:** https://cedi-eye.netlify.app
 
-## Screenshots
+## Demo Video
 
-**Demo video:** _add link here_
+Watch the demo: https://youtu.be/dLyuf6n_JNg
+
+## Screenshots
 
 ### Market
 
